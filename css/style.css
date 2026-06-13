@@ -679,6 +679,15 @@ footer h3{
 body.dark footer{
     background:#020617;
 }
+.copyright{
+    margin-top:20px;
+    font-size:0.9rem;
+    color:#64748b;
+}
+
+body.dark .copyright{
+    color:#94a3b8;
+}
 
 /* ==========================
    MODAL
